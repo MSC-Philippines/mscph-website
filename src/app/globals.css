@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Brand tokens from Figma node 568:1853. */
+:root {
+  --brand-blue: #054ad0;
+  --brand-blue-deep: #04389d;
+  --brand-red: #e23c08;
+  --brand-yellow: #feb308;
+  --background: var(--brand-blue-deep);
+  --foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-red: var(--brand-red);
+  --color-brand-yellow: var(--brand-yellow);
+  --font-sans: var(--font-instrument-sans);
+  --font-display: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-instrument-sans), system-ui, sans-serif;
+}
